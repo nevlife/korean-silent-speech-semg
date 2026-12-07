@@ -1,0 +1,2 @@
+# Formatting only: flake8 (setup.cfg) is the linter.
+line-length = 100
